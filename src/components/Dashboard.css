@@ -1,0 +1,199 @@
+.dashboard {
+  padding: 20px 0;
+}
+
+.dashboard h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+body.dark-mode .dashboard h1 {
+  color: #e0e0e0;
+}
+
+.project-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  background: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+body.dark-mode .project-card {
+  background: #2a2a2a;
+  border-color: #404040;
+  color: #e0e0e0;
+}
+
+body.dark-mode .project-card:hover {
+  box-shadow: 0 2px 8px rgba(255,255,255,0.1);
+}
+
+.project-card h5 {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.project-card .badge {
+  margin-right: 5px;
+}
+
+.projects-container {
+  margin-top: 20px;
+}
+
+.empty-state {
+  padding: 40px;
+  text-align: center;
+  background: #f0f0f0;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+body.dark-mode .empty-state {
+  background: #2a2a2a;
+  color: #b0b0b0;
+}
+
+.task-item {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: white;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.task-item h6 {
+  margin: 0 0 5px 0;
+  font-weight: bold;
+}
+
+body.dark-mode .task-item {
+  background: #2a2a2a;
+  border-color: #404040;
+  color: #e0e0e0;
+}
+
+body.dark-mode .task-item h6 {
+  color: #e0e0e0;
+}
+
+.task-item .badge {
+  margin-left: 10px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.card-header {
+  background: #f9f9f9;
+  border-bottom: 1px solid #ddd;
+  padding: 12px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+body.dark-mode .card {
+  background: #2a2a2a;
+  border-color: #404040;
+}
+
+body.dark-mode .card-header {
+  background: #1f1f1f;
+  border-bottom-color: #404040;
+  color: #e0e0e0;
+}
+
+body.dark-mode .card-body {
+  color: #e0e0e0;
+}
+
+.form-label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid #ddd;
+  padding: 8px;
+  margin-bottom: 10px;
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+  background: #2a2a2a;
+  border-color: #404040;
+  color: #e0e0e0;
+}
+
+body.dark-mode .form-control::placeholder {
+  color: #808080;
+}
+
+.btn {
+  border-radius: 4px;
+  padding: 8px 15px;
+}
+
+.btn-primary {
+  background: #007bff;
+  color: white;
+  border: none;
+}
+
+.btn-secondary {
+  background: #6c757d;
+  color: white;
+  border: none;
+}
+
+.btn-outline-primary {
+  border: 1px solid #007bff;
+  color: #007bff;
+  background: white;
+}
+
+.btn-outline-danger {
+  border: 1px solid #dc3545;
+  color: #dc3545;
+  background: white;
+}
+
+.avatar-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.avatar-item {
+  width: 32px;
+  height: 32px;
+  background-color: #007bff;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stat-card{
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 1px;
+}
